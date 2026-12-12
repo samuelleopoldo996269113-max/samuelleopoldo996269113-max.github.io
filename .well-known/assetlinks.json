@@ -1,1 +1,12 @@
 
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.desenvolvimentopadrao.passos",
+      "sha256_cert_fingerprints":
+        ["68:4E:5F:BC:DB:B8:19:C1:16:F7:C8:CB:F5:53:76:6B:91:B2:93:F3:2D:51:BE:5B:9F:92:6C:F3:8A:1D:6A:6E"]
+    }
+  }
+]
